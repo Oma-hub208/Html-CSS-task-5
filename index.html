@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopt Your Favorite Animal</title>
+
+    <style>
+        body{
+            
+            font-family:arial;
+            justify-items:center;
+            align-items:center;
+            margin: 100px;
+            border  : 2px ;
+            padding: 50px;
+        }
+
+        #form{
+            background-color:brown;
+            padding: 20px;
+            
+        }
+
+        
+
+        form{
+            
+            justify-items: center;
+            display: flex; 
+            flex-direction:column;
+            gap: 15px;
+            padding: 50px;
+            align-items: center;
+        
+        }
+
+            
+        button{
+            font-size: 20px;
+            border-radius: 10px;
+        }
+
+        button:hover{
+            background-color: white;
+            size-adjust: 20px;;
+            color: grey;
+        }
+
+        input, select, textarea{
+            width:300px;
+            height: 30px;
+            border-radius: 10px;
+        }
+
+    
+    </style>
+</head>
+<body>
+    <section id="form">
+        <h1>Adopt Your Favorite Animal</h1>
+        
+        <form id="registration form" action="https://formsubmit.co/chukwumaangeliruoma@gmail.com"
+        method="post" enctype="multipart/form-data" target="_blank">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="_next" value="http://127.0.0.1:5500/Thankyou.html">
+
+        <div>
+            <label for="name" id="label-name"><b>Name</b></label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required >
+        </div><br>
+
+        <div id="options">
+            <label for="Animals" id="label-Animals"><b>Animals</b></label><br>
+            <select id="Animals" name="Animals" required>
+                <option value=""></option>
+                <option value="Dog">Dog</option>
+                <option value="Cat">Cat</option>
+                <option value="Snake">Snake</option>
+                <option value="Crockodile">Crockodile</option>
+            </select>
+        </div><br>
+
+        <div>
+            <label for="comments" id="label-comment"><b>Enter reason for adopting an animal</b></label><br>
+            <textarea name="comments" id="comments" row="10" cols="50" placeholder="comment"></textarea>
+        </div><br>
+
+        <div>
+            <button type="submit" id="submit">submit</button>
+        </div>
+        </form>
+
+    </section>
+    
+</body>
+</html>
